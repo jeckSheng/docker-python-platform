@@ -1,0 +1,21 @@
+services:
+  python309:
+    build: ./python309
+    volumes:
+      - ${APP_DIR:-.}:/app
+    stdin_open: true
+    tty: true
+
+  python311:
+    build: ./python311
+    volumes:
+      - ${APP_DIR:-.}:/app
+    stdin_open: true
+    tty: true
+
+  python312:
+    build: ./python312
+    volumes:
+      - ${APP_DIR:-.}:/app
+    stdin_open: true
+    tty: true
